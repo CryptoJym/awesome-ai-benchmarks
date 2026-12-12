@@ -1,5 +1,23 @@
 [
   {
+    "name": "Robot Daily Exam",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-12-09",
+    "org": "Alibaba Group; Tencent",
+    "maker": "ai-lab",
+    "description": "LLM agents control simulated robots through ten consecutive workdays in six workplaces, keeping notes and code across days; a physical-state verifier scores each day.",
+    "size": "6 workplaces, 10 workdays each",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.15352",
+    "site": "https://www.robot-daily-exam.com",
+    "code": "https://github.com/tapeo-ai/robot-daily-exam",
+    "data": "https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam"
+  },
+  {
     "name": "AgentDexBench",
     "domain": "robotics",
     "category": "LLM agents controlling robots",

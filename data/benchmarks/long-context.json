@@ -1,5 +1,20 @@
 [
   {
+    "name": "DejaVuBench",
+    "domain": "long-context",
+    "category": "Agent memory and context",
+    "date": "2026-12-07",
+    "org": "NVIDIA",
+    "maker": "ai-lab",
+    "description": "Agents work through streams of related tasks of 6-35M tokens or retry one task; measures whether in-context or external memory improves success.",
+    "size": "6 task suites",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.10884"
+  },
+  {
     "name": "FrontierMemory",
     "domain": "long-context",
     "category": "Learning from context",

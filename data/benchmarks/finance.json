@@ -1,5 +1,37 @@
 [
   {
+    "name": "Mortgage-Bench",
+    "domain": "finance",
+    "category": "Banking, deals and modeling",
+    "date": "2026-12-07",
+    "org": "Addy AI",
+    "maker": "company",
+    "description": "Agents process synthetic mortgage files: complete and cite the application, reconcile conflicts, flag risks and recommend approve, suspend or deny; scored on six weighted components.",
+    "size": "150 cases",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.11965"
+  },
+  {
+    "name": "PE Bench",
+    "domain": "finance",
+    "category": "Banking, deals and modeling",
+    "date": "2026-10-19",
+    "org": "Compound",
+    "maker": "company",
+    "description": "Agents do a private equity analyst's deal work from data rooms, producing models, diligence and IC memos; Excel, Word and PowerPoint outputs checked by rubrics.",
+    "size": "58 tasks (12 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://getcompound.ai/pe-bench",
+    "code": "https://github.com/GetCompoundAI/pe-bench",
+    "data": "https://huggingface.co/datasets/CompoundAI/pe-bench"
+  },
+  {
     "name": "Finance Last Exam (FLE)",
     "domain": "finance",
     "category": "Banking, deals and modeling",

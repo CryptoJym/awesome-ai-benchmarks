@@ -1,5 +1,23 @@
 [
   {
+    "name": "TWMI-Bench",
+    "domain": "multimodal",
+    "category": "General image understanding",
+    "date": "2026-12-08",
+    "org": "Nanjing University",
+    "maker": "academia",
+    "description": "Models answer questions spanning multiple images, optionally transforming them with 61 visual tools or code; scored on answer accuracy and trajectory quality.",
+    "size": "1,349 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.13699",
+    "site": "https://lxysl.github.io/TWMI-Bench/",
+    "code": "https://github.com/lxysl/TWMI-Bench",
+    "data": "https://huggingface.co/datasets/lxysl/TWMI-Bench"
+  },
+  {
     "name": "AudioDecisionBench",
     "domain": "multimodal",
     "category": "Audio understanding",

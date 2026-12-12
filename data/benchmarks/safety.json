@@ -1,5 +1,38 @@
 [
   {
+    "name": "MobileWorld-Safety",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-12-04",
+    "org": "Alibaba Group; Fudan University",
+    "maker": "ai-lab",
+    "description": "Mobile-use agents do 180 phone tasks across ten safety challenges; a task counts only if completed safely while asking the user only when needed.",
+    "size": "180 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.07271",
+    "site": "https://tongyi-mai.github.io/MobileWorld-Safety"
+  },
+  {
+    "name": "FraudBench",
+    "domain": "safety",
+    "category": "Honesty and sycophancy",
+    "date": "2026-11-09",
+    "org": "Harvard Law School; University of Oxford",
+    "maker": "academia",
+    "description": "Scenarios re-enacting U.S. court cases give models a chance to misrepresent or conceal material facts when advising, drafting or acting; scored by fraud rate.",
+    "size": "159 scenarios, 477 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2611.12167",
+    "code": "https://github.com/GOAL-Lab/FraudBench-Public",
+    "data": "https://huggingface.co/datasets/GOAL-Lab/FraudBench"
+  },
+  {
     "name": "Arena Safety Leaderboard",
     "domain": "safety",
     "category": "Jailbreaks and refusals",

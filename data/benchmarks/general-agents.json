@@ -1,5 +1,20 @@
 [
   {
+    "name": "PSIVal",
+    "domain": "general-agents",
+    "category": "Personal and work assistants",
+    "date": "2026-12-11",
+    "org": "Meta Superintelligence Labs",
+    "maker": "ai-lab",
+    "description": "Personal agents pursue a person's goals across simulated weeks or months of life events; scored by pass rate over five rollouts per scenario.",
+    "size": "37 scenarios",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://research.meta.ai/blog/psival"
+  },
+  {
     "name": "Vals Swarm Speed",
     "domain": "general-agents",
     "category": "Multi-agent collaboration",

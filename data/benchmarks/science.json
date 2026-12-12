@@ -1,5 +1,37 @@
 [
   {
+    "name": "CryoAnalysisBench",
+    "domain": "science",
+    "category": "Biology and life sciences",
+    "date": "2026-12-10",
+    "org": "OpenAI; Ligo Biosciences",
+    "maker": "ai-lab",
+    "description": "Agents reconstruct cryo-EM density maps and build atomic models from microscope data in offline containers; outputs graded against expert-produced structures.",
+    "size": "100 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+  },
+  {
+    "name": "Science's Last Exam (SLE)",
+    "domain": "science",
+    "category": "Scientific discovery",
+    "date": "2026-11-05",
+    "org": "AItonomy Foundation",
+    "maker": "nonprofit",
+    "description": "Agents pursue research goals across nine disciplines with real tools and data; submitted artifacts are judged by expert checks sealed in advance.",
+    "size": "120 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://sciences-last-exam.org",
+    "code": "https://github.com/Gen-Verse/Science-Last-Exam",
+    "data": "https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam"
+  },
+  {
     "name": "AI4Sci-Bench",
     "domain": "science",
     "category": "Scientific discovery",

@@ -1,5 +1,20 @@
 [
   {
+    "name": "Hospital-bench",
+    "domain": "medicine",
+    "category": "Records and administration",
+    "date": "2026-11-12",
+    "org": "Zavo",
+    "maker": "company",
+    "description": "Agents handle coverage checks, prior authorizations, denials and records requests across 13 simulated hospital systems; tasks scored on outcomes, with any harm zeroing the task.",
+    "size": "48 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://zavo.ai/hospital-bench"
+  },
+  {
     "name": "Frontier EHR: ehr-1",
     "domain": "medicine",
     "category": "Clinical workflow agents",
