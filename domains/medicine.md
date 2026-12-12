@@ -2,11 +2,11 @@
 
 Clinical reasoning, patient conversations, health records and health-system tasks.
 
-59 benchmarks (38 open, 5 partial, 16 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
+60 benchmarks (38 open, 5 partial, 17 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (10) · [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (10) · [Consultations and health chat](#consultations-and-health-chat) (9) · [Medical imaging](#medical-imaging) (8) · [Records and administration](#records-and-administration) (8) · [Evidence and research](#evidence-and-research) (6) · [Mental health](#mental-health) (5) · [Suites and leaderboards](#suites-and-leaderboards) (3)
+Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (10) · [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (10) · [Consultations and health chat](#consultations-and-health-chat) (9) · [Records and administration](#records-and-administration) (9) · [Medical imaging](#medical-imaging) (8) · [Evidence and research](#evidence-and-research) (6) · [Mental health](#mental-health) (5) · [Suites and leaderboards](#suites-and-leaderboards) (3)
 
 ## Clinical workflow agents
 
@@ -52,6 +52,20 @@ Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (10) · [D
 | **HealthBench** ★<br><sub>🟢 open<br>OpenAI (AI lab) · 5,000 conversations</sub> | May&nbsp;12,&nbsp;2025 | Multi-turn health conversations graded against physician-written rubrics covering accuracy, completeness, communication, context seeking and safety. | [paper](https://arxiv.org/abs/2505.08775) · [code](https://github.com/openai/simple-evals) · [data](https://huggingface.co/datasets/mindbench-ai/healthbench-psych) · [site](https://openai.com/index/healthbench) |
 | **HealthBench Hard** ★<br><sub>🟢 open<br>OpenAI (AI lab) · 1,000 conversations</sub> | May&nbsp;12,&nbsp;2025 | Subset of HealthBench conversations on which frontier models scored lowest, reported separately as a harder target. | [paper](https://arxiv.org/abs/2505.08775) · [code](https://github.com/openai/simple-evals) |
 
+## Records and administration
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **Hospital-bench**<br><sub>🔒 closed · 🤖 agent<br>Zavo (company) · 48 tasks</sub> | Nov&nbsp;12,&nbsp;2026 | Agents handle coverage checks, prior authorizations, denials and records requests across 13 simulated hospital systems; tasks scored on outcomes, with any harm zeroing the task. | [site](https://zavo.ai/hospital-bench) |
+| **MedTerm-90**<br><sub>🔒 closed<br>Appen (company) · 1,413 dictations (90.5 hours)</sub> | Sep&nbsp;10,&nbsp;2026 | Speech-to-text systems transcribe real physician dictations across 14 specialties; scored by recall of clinician-validated clinical terms rather than word error rate. | [site](https://www.appen.com/research/medterm-90-medical-speech-to-text-benchmark) |
+| **MDeID**<br><sub>🟢 open<br>Microsoft (AI lab)</sub> | Sep&nbsp;2026 | Multilingual benchmark for de-identifying protected information in medical text. | [code](https://github.com/microsoft/MDeID) |
+| **MLCR (Medical Long Context Reasoning)** ★<br><sub>🟡 partial<br>Wisedocs (company) · 10 cases</sub> | Jun&nbsp;18,&nbsp;2026 | Questions of graded difficulty over long synthetic medical case files (25k-64k tokens) requiring multi-document synthesis, as in claims review. | [code](https://github.com/Wisedocs-AI/medical-long-context-reasoning) · [data](https://huggingface.co/datasets/Wisedocs/mlcr-dataset) · [site](https://www.wisedocs.ai/blogs/medical-long-context-reasoning) |
+| **PSEBench**<br><sub>🔒 closed · 🤖 agent<br>Scale AI; Emory University; Mayo Clinic (company) · 5074</sub> | Jun&nbsp;3,&nbsp;2026 | Decide whether clinical events are reportable adverse events under Minnesota policy, including cases with missing or uncertain information that call for questions or abstention. | [site](https://labs.scale.com/papers/psebench) |
+| **CHI-Bench**<br><sub>🟢 open · 🤖 agent<br>multi-institution (academia)</sub> | May&nbsp;15,&nbsp;2026 | Long-horizon, policy-heavy healthcare operations workflows where agents must follow rules end to end, scored on workflow completion. | [paper](https://arxiv.org/abs/2605.16679) · [code](https://github.com/actava-ai/chi-bench) · [data](https://huggingface.co/datasets/actava/chi-bench) |
+| **HealthAdminBench**<br><sub>🟢 open · 🤖 agent<br>Stanford University; Stanford Health Care (academia) · 135 tasks</sub> | Apr&nbsp;10,&nbsp;2026 | Computer-use agents handle prior authorization, appeals and equipment orders across EHR, payer portal and fax interfaces, graded on every subtask. | [paper](https://arxiv.org/abs/2604.09937) · [code](https://github.com/som-shahlab/health-admin-bench) · [site](https://healthadminbench.stanford.edu) |
+| **MedCode** ★<br><sub>🔒 closed<br>Vals AI (company) · 2,755 records</sub> | Feb&nbsp;2026 | Assign primary and secondary ICD-10-CM diagnosis codes to de-identified hospital stays, scored on code-level accuracy. | [data](https://huggingface.co/datasets/vals-ai/medcode) · [site](https://www.vals.ai/benchmarks/medcode) |
+| **MedScribe** ★<br><sub>🔒 closed<br>Vals AI (company) · 80 transcripts</sub> | Feb&nbsp;2026 | Generate clinical SOAP notes from doctor-patient conversation transcripts, scored against expert-written rubrics of what a clinical reviewer checks. | [site](https://www.vals.ai/benchmarks/medscribe) |
+
 ## Medical imaging
 
 | Benchmark | Released | What it tests | Links |
@@ -64,19 +78,6 @@ Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (10) · [D
 | **MedVLMBench**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Jun&nbsp;19,&nbsp;2025 | Compares generalist and medical vision-language models on diagnosis classification and VQA across radiology, pathology, dermatology and ophthalmology. | [paper](https://arxiv.org/abs/2506.17337) · [code](https://github.com/ubc-tea/MedVLMBench) |
 | **ReXVQA**<br><sub>🟢 open<br>Harvard University; multi-institution (academia)</sub> | Jun&nbsp;4,&nbsp;2025 | Large chest X-ray visual question answering set covering presence, location, negation, differential diagnosis and geometry questions. | [paper](https://arxiv.org/abs/2506.04353) · [data](https://huggingface.co/datasets/rajpurkarlab/ReXVQA) |
 | **MedFrameQA**<br><sub>🟢 open<br>UC Santa Cruz; multi-institution (academia) · 2,851 questions</sub> | May&nbsp;22,&nbsp;2025 | Questions that require reasoning across several related medical images from educational videos, scored by multiple-choice accuracy. | [paper](https://arxiv.org/abs/2505.16964) · [code](https://github.com/haojinw0027/MedFrameQA) |
-
-## Records and administration
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **MedTerm-90**<br><sub>🔒 closed<br>Appen (company) · 1,413 dictations (90.5 hours)</sub> | Sep&nbsp;10,&nbsp;2026 | Speech-to-text systems transcribe real physician dictations across 14 specialties; scored by recall of clinician-validated clinical terms rather than word error rate. | [site](https://www.appen.com/research/medterm-90-medical-speech-to-text-benchmark) |
-| **MDeID**<br><sub>🟢 open<br>Microsoft (AI lab)</sub> | Sep&nbsp;2026 | Multilingual benchmark for de-identifying protected information in medical text. | [code](https://github.com/microsoft/MDeID) |
-| **MLCR (Medical Long Context Reasoning)** ★<br><sub>🟡 partial<br>Wisedocs (company) · 10 cases</sub> | Jun&nbsp;18,&nbsp;2026 | Questions of graded difficulty over long synthetic medical case files (25k-64k tokens) requiring multi-document synthesis, as in claims review. | [code](https://github.com/Wisedocs-AI/medical-long-context-reasoning) · [data](https://huggingface.co/datasets/Wisedocs/mlcr-dataset) · [site](https://www.wisedocs.ai/blogs/medical-long-context-reasoning) |
-| **PSEBench**<br><sub>🔒 closed · 🤖 agent<br>Scale AI; Emory University; Mayo Clinic (company) · 5074</sub> | Jun&nbsp;3,&nbsp;2026 | Decide whether clinical events are reportable adverse events under Minnesota policy, including cases with missing or uncertain information that call for questions or abstention. | [site](https://labs.scale.com/papers/psebench) |
-| **CHI-Bench**<br><sub>🟢 open · 🤖 agent<br>multi-institution (academia)</sub> | May&nbsp;15,&nbsp;2026 | Long-horizon, policy-heavy healthcare operations workflows where agents must follow rules end to end, scored on workflow completion. | [paper](https://arxiv.org/abs/2605.16679) · [code](https://github.com/actava-ai/chi-bench) · [data](https://huggingface.co/datasets/actava/chi-bench) |
-| **HealthAdminBench**<br><sub>🟢 open · 🤖 agent<br>Stanford University; Stanford Health Care (academia) · 135 tasks</sub> | Apr&nbsp;10,&nbsp;2026 | Computer-use agents handle prior authorization, appeals and equipment orders across EHR, payer portal and fax interfaces, graded on every subtask. | [paper](https://arxiv.org/abs/2604.09937) · [code](https://github.com/som-shahlab/health-admin-bench) · [site](https://healthadminbench.stanford.edu) |
-| **MedCode** ★<br><sub>🔒 closed<br>Vals AI (company) · 2,755 records</sub> | Feb&nbsp;2026 | Assign primary and secondary ICD-10-CM diagnosis codes to de-identified hospital stays, scored on code-level accuracy. | [data](https://huggingface.co/datasets/vals-ai/medcode) · [site](https://www.vals.ai/benchmarks/medcode) |
-| **MedScribe** ★<br><sub>🔒 closed<br>Vals AI (company) · 80 transcripts</sub> | Feb&nbsp;2026 | Generate clinical SOAP notes from doctor-patient conversation transcripts, scored against expert-written rubrics of what a clinical reviewer checks. | [site](https://www.vals.ai/benchmarks/medscribe) |
 
 ## Evidence and research
 

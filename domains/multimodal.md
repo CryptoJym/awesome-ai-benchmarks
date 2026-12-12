@@ -2,11 +2,11 @@
 
 Understanding images, documents and charts, video, audio and speech.
 
-67 benchmarks (57 open, 3 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
+68 benchmarks (58 open, 3 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video and audio-visual](#video-and-audio-visual) (14) · [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (13) · [Documents, charts and OCR](#documents-charts-and-ocr) (10) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [Audio understanding](#audio-understanding) (6) · [General image understanding](#general-image-understanding) (6) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (3)
+Sub-categories: [Video and audio-visual](#video-and-audio-visual) (14) · [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (13) · [Documents, charts and OCR](#documents-charts-and-ocr) (10) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [General image understanding](#general-image-understanding) (7) · [Audio understanding](#audio-understanding) (6) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (3)
 
 ## Video and audio-visual
 
@@ -74,6 +74,18 @@ Sub-categories: [Video and audio-visual](#video-and-audio-visual) (14) · [Spoke
 | **MM-IQ**<br><sub>🟢 open<br>Tencent Hunyuan (AI lab) · 2,710 items</sub> | Feb&nbsp;2,&nbsp;2025 | Abstract visual reasoning items modeled on human IQ tests across eight reasoning paradigms; multiple-choice accuracy. | [paper](https://arxiv.org/abs/2502.00698) · [code](https://github.com/AceCHQ/MMIQ) · [data](https://huggingface.co/datasets/huanqia/MM-IQ) · [site](https://acechq.github.io/MMIQ-benchmark/) |
 | **EMMA**<br><sub>🟢 open<br>CUHK; Microsoft (academia) · 2,788 problems</sub> | Jan&nbsp;9,&nbsp;2025 | Math, physics, chemistry and coding problems that require reasoning jointly over images and text rather than either alone; accuracy. | [paper](https://arxiv.org/abs/2501.05444) · [data](https://huggingface.co/datasets/luckychao/EMMA) · [site](https://emma-benchmark.github.io/) |
 
+## General image understanding
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **TWMI-Bench**<br><sub>🟢 open · 🤖 agent<br>Nanjing University (academia) · 1,349 tasks</sub> | Dec&nbsp;8,&nbsp;2026 | Models answer questions spanning multiple images, optionally transforming them with 61 visual tools or code; scored on answer accuracy and trajectory quality. | [paper](https://arxiv.org/abs/2612.13699) · [code](https://github.com/lxysl/TWMI-Bench) · [data](https://huggingface.co/datasets/lxysl/TWMI-Bench) · [site](https://lxysl.github.io/TWMI-Bench/) |
+| **WorldBench**<br><sub>🟢 open<br>Princeton University; New York University; Meta FAIR (academia)</sub> | Jun&nbsp;4,&nbsp;2026 | Manually written questions on visually diverse images drawn from a taxonomy of thousands of concepts that frontier models fail; accuracy. | [paper](https://arxiv.org/abs/2606.06538) · [data](https://huggingface.co/datasets/zlab-princeton/WorldBench) · [site](https://worldbench-vl.github.io/) |
+| **WorldVQA**<br><sub>🟢 open<br>Moonshot AI (AI lab) · 3.5K questions</sub> | Jan&nbsp;28,&nbsp;2026 | Chinese and English questions isolating atomic visual world knowledge, such as naming entities in images, across nine categories; accuracy. | [paper](https://arxiv.org/abs/2602.02537) · [code](https://github.com/MoonshotAI/WorldVQA) · [data](https://huggingface.co/datasets/moonshotai/WorldVQA) |
+| **OSI-Bench (formerly OpenBench)**<br><sub>🟢 open<br>University of Chinese Academy of Sciences; ETH Zurich; Microsoft Research Asia (academia) · 8,736 questions</sub> | Dec&nbsp;22,&nbsp;2025 | Outdoor pedestrian-view spatial reasoning questions built from sensor data, testing transfer beyond indoor scenes; accuracy. | [paper](https://arxiv.org/abs/2512.19683) · [code](https://github.com/mingrui-wu/OSI-Bench) · [data](https://huggingface.co/datasets/HarmlessSR07/OSI-Bench) · [site](https://mingrui-wu.github.io/openbench/) |
+| **Multimodal RewardBench**<br><sub>🟢 open<br>Meta FAIR (AI lab) · 5,211 triplets</sub> | Feb&nbsp;20,&nbsp;2025 | Expert-annotated preference triplets for vision-language reward models covering correctness, preference, knowledge, reasoning, safety and VQA. | [paper](https://arxiv.org/abs/2502.14191) · [code](https://github.com/facebookresearch/multimodal_rewardbench) · [data](https://huggingface.co/datasets/syhuggingface/multimodal_rewardbench) |
+| **SimpleVQA**<br><sub>🟢 open<br>Beihang University; M-A-P; Baidu (academia) · 2,025 questions</sub> | Feb&nbsp;18,&nbsp;2025 | Short fact-seeking questions about images with single verifiable answers, measuring multimodal factuality and hallucination; graded correct, incorrect or not attempted. | [paper](https://arxiv.org/abs/2502.13059) · [code](https://github.com/SimpleVQA/SimpleVQA) · [data](https://huggingface.co/datasets/m-a-p/SimpleVQA) |
+| **MMMU-Pro** ★<br><sub>🟢 open<br>Carnegie Mellon University; Ohio State University (academia) · 1,730 questions</sub> | Sep&nbsp;4,&nbsp;2024 | Harder MMMU: text-solvable items removed, ten answer options, and a vision-only setting where the question is embedded in a screenshot; accuracy. | [paper](https://arxiv.org/abs/2409.02813) · [data](https://huggingface.co/datasets/MMMU/MMMU_Pro) |
+
 ## Audio understanding
 
 | Benchmark | Released | What it tests | Links |
@@ -84,17 +96,6 @@ Sub-categories: [Video and audio-visual](#video-and-audio-visual) (14) · [Spoke
 | **MMSU**<br><sub>🟢 open<br>Chinese University of Hong Kong (academia) · 5,000 questions</sub> | Jun&nbsp;5,&nbsp;2025 | Spoken language understanding and reasoning across 47 tasks covering phonetics, prosody, semantics and paralinguistics; accuracy. | [paper](https://arxiv.org/abs/2506.04779) · [data](https://huggingface.co/datasets/ddwang2000/MMSU) |
 | **MMAR**<br><sub>🟢 open<br>Shanghai Jiao Tong University (academia) · 1,000 items</sub> | May&nbsp;19,&nbsp;2025 | Deep reasoning questions over sound, music, speech and mixed audio, organized in four reasoning layers; accuracy. | [paper](https://arxiv.org/abs/2505.13032) · [code](https://github.com/ddlBoJack/MMAR) · [data](https://huggingface.co/datasets/BoJack/MMAR) |
 | **BLAB**<br><sub>🟢 open<br>University of Washington; Stanford University; Ohio State University (academia) · 833 hours of audio</sub> | May&nbsp;5,&nbsp;2025 | Long-form audio averaging 51 minutes with questions on localization, counting, emotion and duration; accuracy, plus a short BLAB-mini subset. | [paper](https://arxiv.org/abs/2505.03054) · [code](https://github.com/orevaahia/brutally_long_audio_bench) · [data](https://huggingface.co/datasets/oreva/blab_long_audio) |
-
-## General image understanding
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **WorldBench**<br><sub>🟢 open<br>Princeton University; New York University; Meta FAIR (academia)</sub> | Jun&nbsp;4,&nbsp;2026 | Manually written questions on visually diverse images drawn from a taxonomy of thousands of concepts that frontier models fail; accuracy. | [paper](https://arxiv.org/abs/2606.06538) · [data](https://huggingface.co/datasets/zlab-princeton/WorldBench) · [site](https://worldbench-vl.github.io/) |
-| **WorldVQA**<br><sub>🟢 open<br>Moonshot AI (AI lab) · 3.5K questions</sub> | Jan&nbsp;28,&nbsp;2026 | Chinese and English questions isolating atomic visual world knowledge, such as naming entities in images, across nine categories; accuracy. | [paper](https://arxiv.org/abs/2602.02537) · [code](https://github.com/MoonshotAI/WorldVQA) · [data](https://huggingface.co/datasets/moonshotai/WorldVQA) |
-| **OSI-Bench (formerly OpenBench)**<br><sub>🟢 open<br>University of Chinese Academy of Sciences; ETH Zurich; Microsoft Research Asia (academia) · 8,736 questions</sub> | Dec&nbsp;22,&nbsp;2025 | Outdoor pedestrian-view spatial reasoning questions built from sensor data, testing transfer beyond indoor scenes; accuracy. | [paper](https://arxiv.org/abs/2512.19683) · [code](https://github.com/mingrui-wu/OSI-Bench) · [data](https://huggingface.co/datasets/HarmlessSR07/OSI-Bench) · [site](https://mingrui-wu.github.io/openbench/) |
-| **Multimodal RewardBench**<br><sub>🟢 open<br>Meta FAIR (AI lab) · 5,211 triplets</sub> | Feb&nbsp;20,&nbsp;2025 | Expert-annotated preference triplets for vision-language reward models covering correctness, preference, knowledge, reasoning, safety and VQA. | [paper](https://arxiv.org/abs/2502.14191) · [code](https://github.com/facebookresearch/multimodal_rewardbench) · [data](https://huggingface.co/datasets/syhuggingface/multimodal_rewardbench) |
-| **SimpleVQA**<br><sub>🟢 open<br>Beihang University; M-A-P; Baidu (academia) · 2,025 questions</sub> | Feb&nbsp;18,&nbsp;2025 | Short fact-seeking questions about images with single verifiable answers, measuring multimodal factuality and hallucination; graded correct, incorrect or not attempted. | [paper](https://arxiv.org/abs/2502.13059) · [code](https://github.com/SimpleVQA/SimpleVQA) · [data](https://huggingface.co/datasets/m-a-p/SimpleVQA) |
-| **MMMU-Pro** ★<br><sub>🟢 open<br>Carnegie Mellon University; Ohio State University (academia) · 1,730 questions</sub> | Sep&nbsp;4,&nbsp;2024 | Harder MMMU: text-solvable items removed, ten answer options, and a vision-only setting where the question is embedded in a screenshot; accuracy. | [paper](https://arxiv.org/abs/2409.02813) · [data](https://huggingface.co/datasets/MMMU/MMMU_Pro) |
 
 ## Speech recognition and synthesis
 

@@ -2,11 +2,11 @@
 
 Writing, fixing and reviewing code, from functions to whole repositories, kernels and data work.
 
-161 benchmarks (121 open, 17 partial, 23 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
+163 benchmarks (122 open, 17 partial, 24 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Repository issues and features](#repository-issues-and-features) (45) · [Building apps, sites and programs](#building-apps-sites-and-programs) (29) · [Code generation and competitions](#code-generation-and-competitions) (27) · [Code review, testing and understanding](#code-review-testing-and-understanding) (18) · [Performance and GPU kernels](#performance-and-gpu-kernels) (16) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (9) · [Indexes and suites](#indexes-and-suites) (5)
+Sub-categories: [Repository issues and features](#repository-issues-and-features) (46) · [Building apps, sites and programs](#building-apps-sites-and-programs) (30) · [Code generation and competitions](#code-generation-and-competitions) (27) · [Code review, testing and understanding](#code-review-testing-and-understanding) (18) · [Performance and GPU kernels](#performance-and-gpu-kernels) (16) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (9) · [Indexes and suites](#indexes-and-suites) (5)
 
 ## Repository issues and features
 
@@ -14,6 +14,7 @@ Sub-categories: [Repository issues and features](#repository-issues-and-features
 |---|---|---|---|
 | **MergeReady-Bench**<br><sub>🟢 open · 🤖 agent<br>University of Maryland (academia) · 50 tasks</sub> | Nov&nbsp;30,&nbsp;2026 | Agent changes built from recent pull requests are graded as solved, merge-ready (code checks and review judge) and trustworthy, beyond passing tests. | [paper](https://arxiv.org/abs/2612.02506) · [data](https://huggingface.co/datasets/relai-ai/mergeready-bench) |
 | **SWE-sweep** ★<br><sub>🟢 open · 🤖 agent<br>Meta; Stanford University; Princeton University (AI lab)</sub> | Nov&nbsp;25,&nbsp;2026 | Agents must find and fix unreported bugs in real repositories with no issue given, scored on verified fixes. | [paper](https://arxiv.org/abs/2611.35250) · [code](https://github.com/facebookresearch/swe-sweep) · [site](https://swesweep.com) |
+| **SWE-CoWork**<br><sub>🟢 open · 🤖 agent<br>TokenWave AI (company) · 101 tasks</sub> | Nov&nbsp;15,&nbsp;2026 | Coding agents join a simulated engineering organization, recover requirements from 26 colleagues and records, then implement changes checked by hidden executable tests. | [paper](https://arxiv.org/abs/2611.20218) · [code](https://github.com/TokenWave-AI/swe-cowork-bench) · [data](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) · [site](https://tokenwave-ai.github.io/swe-cowork-page) |
 | **ExpertCrowd-SWE**<br><sub>🔒 closed · 🤖 agent<br>HUD; Toptal (company)</sub> | Nov&nbsp;9,&nbsp;2026 | Expert-built software engineering tasks evaluating frontier LLMs and coding agents against professional grading criteria. | [site](https://www.hud.ai/blog/expertcrowd-swe-press-release) |
 | **FeatureLoop**<br><sub>🔒 closed · 🤖 agent<br>Tencent Hunyuan; Chinese University of Hong Kong (AI lab) · 61 tasks</sub> | Oct&nbsp;26,&nbsp;2026 | Coding agents implement features while requirements change through simulated user and test feedback across 34 repositories. | [paper](https://arxiv.org/abs/2610.35488) |
 | **sudo L7**<br><sub>🔒 closed · 🤖 agent<br>Surge AI (company) · 60 tasks</sub> | Oct&nbsp;8,&nbsp;2026 | Coding agents handle open-ended engineering requests in mostly private production codebases; graders apply expert rubrics on judgment, verification and correctness. | [paper](https://arxiv.org/abs/2611.30517) · [site](https://surgehq.ai/benchmarks/sudo-l7) |
@@ -62,6 +63,7 @@ Sub-categories: [Repository issues and features](#repository-issues-and-features
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Spec2Repo**<br><sub>🔒 closed · 🤖 agent<br>Alibaba Group (AI lab) · 150 tasks</sub> | Dec&nbsp;8,&nbsp;2026 | Agents build a whole repository from a behavioral specification and an empty workspace in five languages; hidden tests give the share of capabilities fully passing. | [paper](https://arxiv.org/abs/2612.13254) · [site](https://openenvision.github.io/Spec2Repo) |
 | **Arena 3D** ★<br><sub>🔒 closed · 🤖 agent<br>Arena (LMArena) (company)</sub> | Nov&nbsp;24,&nbsp;2026 | Users compare 3D builds made by two anonymous models in Code Arena and vote; models are ranked by vote-based ratings. | [site](https://arena.ai/leaderboard) |
 | **AA-3D** ★<br><sub>🟡 partial · 🤖 agent<br>Artificial Analysis (company) · 55</sub> | Oct&nbsp;12,&nbsp;2026 | Agents turn written briefs into interactive three.js scenes in an offline sandbox, ranked by Elo from blind pairwise human votes. | [site](https://artificialanalysis.ai/evaluations/aa-3d) |
 | **Web Clone Bench**<br><sub>🔒 closed · 🤖 agent<br>Plato (company) · 9 web apps</sub> | Oct&nbsp;5,&nbsp;2026 | Agents explore nine reference web apps and build functional replicas; graded by hundreds of verifiers. | [site](https://plato.so/research/web-clone-bench/) |

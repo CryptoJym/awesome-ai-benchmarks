@@ -2,16 +2,17 @@
 
 Vision-language-action models and robot policies, in simulation and on real robots.
 
-35 benchmarks (22 open, 8 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
+36 benchmarks (23 open, 8 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (7) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (7) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3) · [Robustness and generalization](#robustness-and-generalization) (3)
+Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (8) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (7) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3) · [Robustness and generalization](#robustness-and-generalization) (3)
 
 ## LLM agents controlling robots
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Robot Daily Exam**<br><sub>🟢 open · 🤖 agent<br>Alibaba Group; Tencent (AI lab) · 6 workplaces, 10 workdays each</sub> | Dec&nbsp;9,&nbsp;2026 | LLM agents control simulated robots through ten consecutive workdays in six workplaces, keeping notes and code across days; a physical-state verifier scores each day. | [paper](https://arxiv.org/abs/2612.15352) · [code](https://github.com/tapeo-ai/robot-daily-exam) · [data](https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam) · [site](https://www.robot-daily-exam.com) |
 | **AgentDexBench**<br><sub>🔒 closed · 🤖 agent<br>Collinear AI (company) · 25 tasks</sub> | Dec&nbsp;3,&nbsp;2026 | LLM agents set every joint target of a simulated five-fingered robot hand from camera images to do kitchen tasks; scored by pass rate. | [site](https://blog.collinear.ai/p/agentdexbench) |
 | **AA-Robotics-Sim** ★<br><sub>🔒 closed · 🤖 agent<br>Artificial Analysis (company)</sub> | Nov&nbsp;25,&nbsp;2026 | Tests whether language models can drive a simulated humanoid robot to complete tasks. | [site](https://artificialanalysis.ai/articles) |
 | **Dual-Arm Sim**<br><sub>🟡 partial · 🤖 agent<br>micro1 (company)</sub> | Oct&nbsp;30,&nbsp;2026 | Models control simulated robot arms in an operating room from images and sensors; steps scored against simulator ground truth, including safety. | [data](https://huggingface.co/datasets/micro1-inc/Dual-ArmSim) · [site](https://www.micro1.ai/benchmarks/dual-arm-sim) |

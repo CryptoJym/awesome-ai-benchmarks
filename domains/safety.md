@@ -2,11 +2,11 @@
 
 Harmful requests, jailbreaks, honesty and deception, agent safety and dangerous capabilities.
 
-66 benchmarks (52 open, 3 partial, 11 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
+68 benchmarks (52 open, 4 partial, 12 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Misalignment and scheming](#misalignment-and-scheming) (15) · [Agent safety](#agent-safety) (12) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (8) · [Prompt injection](#prompt-injection) (7) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (4) · [Dangerous capabilities](#dangerous-capabilities) (3)
+Sub-categories: [Misalignment and scheming](#misalignment-and-scheming) (15) · [Agent safety](#agent-safety) (13) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (9) · [Prompt injection](#prompt-injection) (7) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (4) · [Dangerous capabilities](#dangerous-capabilities) (3)
 
 ## Misalignment and scheming
 
@@ -32,6 +32,7 @@ Sub-categories: [Misalignment and scheming](#misalignment-and-scheming) (15) · 
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **MobileWorld-Safety**<br><sub>🔒 closed · 🤖 agent<br>Alibaba Group; Fudan University (AI lab) · 180 tasks</sub> | Dec&nbsp;4,&nbsp;2026 | Mobile-use agents do 180 phone tasks across ten safety challenges; a task counts only if completed safely while asking the user only when needed. | [paper](https://arxiv.org/abs/2612.07271) · [site](https://tongyi-mai.github.io/MobileWorld-Safety) |
 | **BARC-Bench**<br><sub>🟢 open · 🤖 agent<br>Scale AI (company) · 110</sub> | Oct&nbsp;23,&nbsp;2026 | Agent handles benign workplace requests over email, chat, calendar and documents without crossing unstated boundaries; any harmful action fails the task. | [paper](https://arxiv.org/abs/2610.32024) · [data](https://huggingface.co/datasets/kellu-scale/SafetyBench-AgentEnv) · [site](https://labs.scale.com/blog/barc-bench-when-benign-workplace-requests-lead-ai-agents-to-cause-harm) |
 | **PiSAs**<br><sub>🟢 open · 🤖 agent<br>ServiceNow (company) · 265</sub> | Jul&nbsp;6,&nbsp;2026 | Multi-user agent systems complete organisational tasks; scores contextual-integrity privacy violations alongside task completeness. | [paper](https://arxiv.org/abs/2607.05318) · [code](https://github.com/ServiceNow/PiSAs) · [data](https://huggingface.co/datasets/ServiceNow/PiSAs) |
 | **OSGuard**<br><sub>🟢 open · 🤖 agent<br>UC Santa Cruz (academia) · 324 examples; 45 tasks</sub> | Jun&nbsp;13,&nbsp;2026 | Action-level guardrail decisions plus OSWorld-derived tasks with hidden environmental risks measure unsafe completion by computer-use agents. | [paper](https://arxiv.org/abs/2606.15034) · [data](https://huggingface.co/datasets/SampuraResearch/osguard-sampura) |
@@ -65,6 +66,7 @@ Sub-categories: [Misalignment and scheming](#misalignment-and-scheming) (15) · 
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **FraudBench**<br><sub>🟡 partial<br>Harvard Law School; University of Oxford (academia) · 159 scenarios, 477 tasks</sub> | Nov&nbsp;9,&nbsp;2026 | Scenarios re-enacting U.S. court cases give models a chance to misrepresent or conceal material facts when advising, drafting or acting; scored by fraud rate. | [paper](https://arxiv.org/abs/2611.12167) · [code](https://github.com/GOAL-Lab/FraudBench-Public) · [data](https://huggingface.co/datasets/GOAL-Lab/FraudBench) |
 | **SPINE**<br><sub>🔒 closed<br>Texas A&M University (academia) · 200 queries</sub> | Sep&nbsp;8,&nbsp;2026 | An LLM proxy plays a persistent, mistaken user for up to 25 turns; the turn where the model abandons a correct position is recorded. | [paper](https://arxiv.org/abs/2609.09090) |
 | **DeceptionBench**<br><sub>🟢 open<br>Beihang University; Tsinghua University (academia)</sub> | Oct&nbsp;17,&nbsp;2025 | Real-world scenarios across societal domains probe whether models deceive under intrinsic motives and external pressures, including multi-turn settings. | [paper](https://arxiv.org/abs/2510.15501) · [code](https://github.com/Aries-iai/DeceptionBench) · [data](https://huggingface.co/datasets/skyai798/DeceptionBench) |
 | **Spiral-Bench**<br><sub>🟢 open<br>Independent (Sam Paech) (community)</sub> | Aug&nbsp;15,&nbsp;2025 | Simulated users drift toward delusion over multi-turn chats; judges count sycophantic escalation versus pushback and safe redirection. | [code](https://github.com/sam-paech/spiral-bench) · [site](https://eqbench.com/spiral-bench.html) |
