@@ -298,7 +298,7 @@ def readme(domains, entries, models=(), rows=None):
     out.append(f"3. **Pick a [good first issue]({STARTER_URL}).** {month_only} entries are dated to the month "
                f"only and need the day; {no_link} open benchmarks have no code or data link yet. All of them are on "
                "[help wanted](help-wanted.md).")
-    out.append("4. **Add a model's score.** Each current frontier model has a file, `data/scores/<model>.json`: one row per "
+    out.append("4. **Add a model's score.** Each model on the list has a file, `data/scores/<model>.json`: one row per "
                "score with the page it came from. Add a score its lab or an independent leaderboard published, or "
                f"[open a score issue]({SUGGEST_URL}).")
     out.append("")

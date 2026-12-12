@@ -26,7 +26,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 SITE = "https://frontiermining.ai/bench/"
-MODEL_FIELDS = ["id", "name", "lab", "released", "card", "flagship"]
+MODEL_FIELDS = ["id", "name", "lab", "released", "card", "flagship", "previous"]
 MODEL_REQUIRED = ["id", "name", "lab", "released", "card"]
 SCORE_FIELDS = ["benchmark", "score", "unit", "metric", "setting", "source", "by", "date", "note"]
 SCORE_REQUIRED = ["benchmark", "score", "source", "by", "date"]
@@ -94,6 +94,10 @@ def validate(models, rows, entries=None):
             errors.append(f"{where}: card is not a URL")
         if "flagship" in m and not isinstance(m["flagship"], bool):
             errors.append(f"{where}: flagship must be true or false")
+        if "previous" in m and not isinstance(m["previous"], bool):
+            errors.append(f"{where}: previous must be true or false")
+        if m.get("previous") and m.get("flagship"):
+            errors.append(f"{where}: a previous-generation model is not its lab's flagship")
     flagships = Counter(m["lab"] for m in models if m.get("flagship"))
     for lab, n in flagships.items():
         if n > 1:
@@ -168,16 +172,8 @@ def unlisted(models, rows, entries):
     return dict(sorted(out.items(), key=lambda kv: (-len(kv[1]), kv[0].lower())))
 
 
-def readme_section(models, rows, entries):
-    if not models:
-        return []
-    idx = _index(entries)
-    total = sum(len(rows.get(m["id"], [])) for m in models)
-    out = ["## By model", "",
-           f"What **{len(models)} current frontier models** scored: **{total} scores**, each as the model's lab reported "
-           "it or as an independent leaderboard measured it, with the page it came from. Settings differ between "
-           f"sources (tools, effort, attempts), so compare with care. **[Compare them side by side on the site →]({SITE}?view=model)**", "",
-           "| Model | Lab | Released | Scores | On this list |", "|---|---|---|---:|---:|"]
+def _model_rows(models, rows, idx):
+    out = ["| Model | Lab | Released | Scores | On this list |", "|---|---|---|---:|---:|"]
     for m in models:
         lst = rows.get(m["id"], [])
         on = sum(1 for s in lst if key(s["benchmark"]) in idx)
@@ -185,8 +181,29 @@ def readme_section(models, rows, entries):
         split = f"{len(lst)} <sub>({c['lab']} lab · {c['independent']} independent)</sub>"
         name = f"**[{_cell(m['name'])}](models/{m['id']}.md)**" + (" ★" if m.get("flagship") else "")
         out.append(f"| {name} | {_cell(m['lab'])} | {show_date(m.get('released'))} | {split} | {on} |")
-    out += ["", "★ the lab's flagship. A model is listed while it is current: when its lab supersedes it, it makes way "
-            "for the newer one.", ""]
+    return out
+
+
+def readme_section(models, rows, entries):
+    if not models:
+        return []
+    idx = _index(entries)
+    current = [m for m in models if not m.get("previous")]
+    previous = [m for m in models if m.get("previous")]
+    total = sum(len(rows.get(m["id"], [])) for m in current)
+    out = ["## By model", "",
+           f"What **{len(current)} current frontier models** scored: **{total} scores**, each as the model's lab reported "
+           "it or as an independent leaderboard measured it, with the page it came from. Settings differ between "
+           f"sources (tools, effort, attempts), so compare with care. **[Compare them side by side on the site →]({SITE}?view=model)**", ""]
+    out += _model_rows(current, rows, idx)
+    out += ["", "★ the lab's flagship. When its lab supersedes a model, it moves to the previous generation below.", ""]
+    if previous:
+        ptotal = sum(len(rows.get(m["id"], [])) for m in previous)
+        out += ["### Previous generation", "",
+                f"Each lab's model from the generation before, for comparison: **{len(previous)} models**, **{ptotal} scores**. "
+                f"On the site they show with the Previous generation toggle. **[Compare them on the site →]({SITE}?view=model&prev=1)**", ""]
+        out += _model_rows(previous, rows, idx)
+        out += ["", "A lab's generation before these leaves the list.", ""]
     missing = unlisted(models, rows, entries)
     if missing:
         out += ["### Reported, not on the list yet", "",
@@ -205,11 +222,13 @@ def model_pages(models, rows, entries, domains):
     for m in models:
         lst = rows.get(m["id"], [])
         c = Counter(s["by"] for s in lst)
+        prev = "&prev=1" if m.get("previous") else ""
         out = [f"# {m['name']}", "",
                f"{m['lab']} · released {show_date(m.get('released'))} · [model card]({m['card']})"
-               + (" · the lab's flagship" if m.get("flagship") else ""), "",
+               + (" · the lab's flagship" if m.get("flagship") else "")
+               + (" · previous generation" if m.get("previous") else ""), "",
                f"{len(lst)} scores: {c['lab']} reported by {m['lab']}, {c['independent']} measured independently. "
-               f"[All models](../README.md#by-model) · [Compare on the site]({SITE}?view=model&models={m['id']})", ""]
+               f"[All models](../README.md#by-model) · [Compare on the site]({SITE}?view=model{prev}&models={m['id']})", ""]
         groups = defaultdict(list)
         for s in lst:
             e = idx.get(key(s["benchmark"]))

@@ -62,8 +62,9 @@ and rebuilt automatically once a pull request is merged, so never edit those by 
 
 ## Add a score
 
-The by-model view lists what the current frontier models scored. `data/models.json` names them (one row each: `id`,
-`name`, `lab`, `released`, `card`, and `flagship: true` for one model per lab), and each has a file of scores,
+The by-model view lists what the current frontier models scored, and each lab's previous-generation model beside them.
+`data/models.json` names them (one row each: `id`, `name`, `lab`, `released`, `card`, `flagship: true` for one current
+model per lab, and `previous: true` for a previous-generation model), and each has a file of scores,
 `data/scores/<id>.json`:
 
 ```json
@@ -90,7 +91,8 @@ The by-model view lists what the current frontier models scored. `data/models.js
 - **unit:** `%` for percentages, else what the number counts (`Elo`, `points`, `USD`).
 - Scores where lower is better (attack success, refusal or hallucination rates) are left out, so the best score in a row
   is always the highest.
-- A model leaves the list when its lab supersedes it; its scores leave with it.
+- When its lab supersedes a model, it gets `previous: true` and stays as the previous generation; the lab's generation
+  before that leaves the list, and its scores leave with it.
 
 ## What belongs here
 
