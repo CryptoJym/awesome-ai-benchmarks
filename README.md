@@ -1,14 +1,14 @@
 # Awesome AI Benchmarks
 
-A map of **1,352 benchmarks** for LLMs, AI agents and physical AI, focused on what came out since 2025: the frontier benchmarks every model card cites, and the domain benchmarks that AI labs, startups and universities publish for law, finance, medicine, science, software and other real work.
+A map of **1,353 benchmarks** for LLMs, AI agents and physical AI, focused on what came out since 2025: the frontier benchmarks every model card cites, and the domain benchmarks that AI labs, startups and universities publish for law, finance, medicine, science, software and other real work.
 
 **[Browse them by domain and by model, search and filter them on the site →](https://frontiermining.ai/bench/)**
 
 > **Know a benchmark that's missing?** [Comment on this issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/1) with its name and a link; that's all we need. Spot a mistake? [Tell us in an issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/new/choose), or [fix it yourself](CONTRIBUTING.md) by editing one JSON file, right in the browser. See [Contribute](#contribute).
 
-- **1304** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
-- **977 open, 166 partial, 209 closed**; 5 are announced and not out yet.
-- **486** come from companies and startups, 274 from AI labs, 504 from universities, 70 from nonprofits and institutes and 18 from independent researchers and communities.
+- **1305** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
+- **977 open, 167 partial, 209 closed**; 5 are announced and not out yet.
+- **487** come from companies and startups, 274 from AI labs, 504 from universities, 70 from nonprofits and institutes and 18 from independent researchers and communities.
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
@@ -22,7 +22,7 @@ Maintained by [Frontier Mining Lab](https://frontiermining.ai) with contribution
 
 | Domain | Benchmarks | Open · partial · closed | Sub-categories |
 |---|---:|---|---|
-| **[Knowledge Work & Enterprise](domains/professional.md)**<br><sub>Economically valuable work across occupations, office and enterprise agents, customer service and other industry verticals.</sub> | 79 | 37 · 14 · 28 | Documents, spreadsheets and data, Workplace and office agents, Cross-occupation expert work, Industry and public sector, Sales and marketing, Customer service and shopping, Education and tutoring, Consulting and management |
+| **[Knowledge Work & Enterprise](domains/professional.md)**<br><sub>Economically valuable work across occupations, office and enterprise agents, customer service and other industry verticals.</sub> | 80 | 37 · 15 · 28 | Documents, spreadsheets and data, Workplace and office agents, Cross-occupation expert work, Industry and public sector, Sales and marketing, Customer service and shopping, Education and tutoring, Consulting and management |
 | **[Law](domains/law.md)**<br><sub>Legal research, drafting, contracts, litigation and legal reasoning.</sub> | 39 | 19 · 7 · 13 | Legal agents and practice, Legal research and citations, Contracts, Exams and legal reasoning, Client advice and consultation, Litigation and drafting, Indexes and product comparisons |
 | **[Finance & Accounting](domains/finance.md)**<br><sub>Analyst and banking work, financial documents and numbers, accounting, tax and insurance.</sub> | 79 | 43 · 17 · 19 | Banking, deals and modeling, Research and advisory agents, Filings and document reading, Financial reasoning and QA, Accounting and tax, Trading and economic decisions, Insurance and fraud, Indexes and verifier tests |
 | **[Medicine & Health](domains/medicine.md)**<br><sub>Clinical reasoning, patient conversations, health records and health-system tasks.</sub> | 60 | 38 · 5 · 17 | Clinical workflow agents, Diagnosis and clinical reasoning, Consultations and health chat, Records and administration, Medical imaging, Evidence and research, Mental health, Suites and leaderboards |
@@ -418,6 +418,7 @@ The 30 most recently published, newest first. Each domain page has the full list
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **PSIVal**<br><sub>🔒 closed · 🤖 agent<br>General Agents · Meta Superintelligence Labs (AI lab) · 37 scenarios</sub> | Dec&nbsp;11,&nbsp;2026 | Personal agents pursue a person's goals across simulated weeks or months of life events; scored by pass rate over five rollouts per scenario. | [site](https://research.meta.ai/blog/psival) |
+| **Workgrade**<br><sub>🟡 partial · 🤖 agent<br>Knowledge Work & Enterprise · Utlyze (company) · 240 cases (72 public, 12 in the first comparison)</sub> | Dec&nbsp;11,&nbsp;2026 | Agents reconcile invoices, bookings and changing instructions across four business functions, scored by exact checks and blind review. | [code](https://github.com/WorkgradeAI/workgrade-benchmarks) · [data](https://huggingface.co/datasets/Cryptojim/workgrade) · [site](https://workgrade.org/) |
 | **CryoAnalysisBench**<br><sub>🔒 closed · 🤖 agent<br>Science & Engineering · OpenAI; Ligo Biosciences (AI lab) · 100 tasks</sub> | Dec&nbsp;10,&nbsp;2026 | Agents reconstruct cryo-EM density maps and build atomic models from microscope data in offline containers; outputs graded against expert-produced structures. | [site](https://openai.com/index/reconstructing-molecular-structures-with-ai/) |
 | **ExploitBench PLUS**<br><sub>🔒 closed · 🤖 agent<br>Cybersecurity · General Analysis; Carnegie Mellon University (company) · 52 tasks</sub> | Dec&nbsp;9,&nbsp;2026 | Agents turn V8 bugs into Chrome renderer exploits, each needing a separate V8 sandbox escape; a difficulty-weighted ladder scores how far each gets. | [site](https://exploitbench.ai/plus/) |
 | **FrontierRSI**<br><sub>🟡 partial · 🤖 agent<br>Long-horizon & AI R&D · Abundant (company) · 27 tasks (8 public)</sub> | Dec&nbsp;9,&nbsp;2026 | Open-ended AI research tasks on real GPUs (pre-training, post-training, inference, kernels) scored on held-out loss, latency or throughput. | [code](https://github.com/abundant-ai/frontier-rsi) · [site](https://frontier-rsi.org) |
@@ -446,7 +447,6 @@ The 30 most recently published, newest first. Each domain page has the full list
 | **Arena Safety Leaderboard** ★<br><sub>🔒 closed<br>Safety & Alignment · Arena (LMArena) (company)</sub> | Dec&nbsp;3,&nbsp;2026 | Preview leaderboard ranking how often models assist with real-world harm in Arena conversations. | [site](https://arena.ai/blog) |
 | **Arena Safety Leaderboard Preview**<br><sub>🔒 closed<br>Safety & Alignment · Arena (arena.ai) (company)</sub> | Dec&nbsp;3,&nbsp;2026 | Ranks how often 15 open-weight models assist with real-world harmful requests drawn from Arena traffic. | [site](https://arena.ai/blog/safety-leaderboard-preview) |
 | **DAYJOB: Accounting**<br><sub>🟡 partial · 🤖 agent<br>Finance & Accounting · Surge AI (company) · 50</sub> | Dec&nbsp;3,&nbsp;2026 | Agents complete long accounting jobs; graded pass or fail against expert rubrics. | [data](https://huggingface.co/datasets/surgeai/DAYJOB-accounting) · [site](https://surgehq.ai/benchmarks/dayjob-accounting) |
-| **DeepCVE**<br><sub>🟡 partial · 🤖 agent<br>Cybersecurity · General Analysis (company) · 110 tasks (60 public)</sub> | Dec&nbsp;3,&nbsp;2026 | Agents patch real, previously undisclosed vulnerabilities; deterministic tests check that the fix closes the hole without breaking legitimate behavior. | [data](https://huggingface.co/datasets/GeneralAnalysis/deepcve-public) · [site](https://deepcve.generalanalysis.com/) |
 
 ## Announced
 

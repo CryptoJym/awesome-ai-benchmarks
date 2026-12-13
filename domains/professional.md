@@ -2,11 +2,11 @@
 
 Economically valuable work across occupations, office and enterprise agents, customer service and other industry verticals.
 
-79 benchmarks (37 open, 14 partial, 28 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=professional)
+80 benchmarks (37 open, 15 partial, 28 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=professional)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Documents, spreadsheets and data](#documents-spreadsheets-and-data) (17) · [Workplace and office agents](#workplace-and-office-agents) (15) · [Cross-occupation expert work](#cross-occupation-expert-work) (14) · [Industry and public sector](#industry-and-public-sector) (10) · [Sales and marketing](#sales-and-marketing) (7) · [Customer service and shopping](#customer-service-and-shopping) (6) · [Education and tutoring](#education-and-tutoring) (6) · [Consulting and management](#consulting-and-management) (4)
+Sub-categories: [Documents, spreadsheets and data](#documents-spreadsheets-and-data) (17) · [Workplace and office agents](#workplace-and-office-agents) (16) · [Cross-occupation expert work](#cross-occupation-expert-work) (14) · [Industry and public sector](#industry-and-public-sector) (10) · [Sales and marketing](#sales-and-marketing) (7) · [Customer service and shopping](#customer-service-and-shopping) (6) · [Education and tutoring](#education-and-tutoring) (6) · [Consulting and management](#consulting-and-management) (4)
 
 ## Documents, spreadsheets and data
 
@@ -34,6 +34,7 @@ Sub-categories: [Documents, spreadsheets and data](#documents-spreadsheets-and-d
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Workgrade**<br><sub>🟡 partial · 🤖 agent<br>Utlyze (company) · 240 cases (72 public, 12 in the first comparison)</sub> | Dec&nbsp;11,&nbsp;2026 | Agents reconcile invoices, bookings and changing instructions across four business functions, scored by exact checks and blind review. | [code](https://github.com/WorkgradeAI/workgrade-benchmarks) · [data](https://huggingface.co/datasets/Cryptojim/workgrade) · [site](https://workgrade.org/) |
 | **AA-PaperPusher** ★<br><sub>🟢 open · 🤖 agent<br>Artificial Analysis (company) · 52</sub> | Dec&nbsp;8,&nbsp;2026 | Agents complete synthetic office tasks in web-based Office apps through a browser; graded by 204 deterministic checks. | [data](https://huggingface.co/datasets/ArtificialAnalysis/AA-PaperPusher) · [site](https://artificialanalysis.ai/articles/ai-agents-office-work-browser) |
 | **DeepWork**<br><sub>🟡 partial · 🤖 agent<br>Retriever AI (company) · 306 tasks (30 public)</sub> | Dec&nbsp;5,&nbsp;2026 | Browser agents complete enterprise tasks across ten coupled apps in live headless Chrome at four difficulty tiers; programmatic verifiers give strict pass@1. | [paper](https://arxiv.org/abs/2612.08483) · [site](https://rtrvr.ai/deepwork) |
 | **NeoSigma Enterprise Bench**<br><sub>🔒 closed · 🤖 agent<br>NeoSigma (company) · 80 tasks</sub> | Dec&nbsp;3,&nbsp;2026 | Agents run multi-step business operations in a simulated company across email, chat and documents; a task passes only when every critical verifier passes. | [site](https://neosigma.ai/blog/enterprise-bench) |

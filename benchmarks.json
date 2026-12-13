@@ -182,6 +182,23 @@
    "site": "https://research.meta.ai/blog/psival"
   },
   {
+   "name": "Workgrade",
+   "domain": "professional",
+   "category": "Workplace and office agents",
+   "date": "2026-12-11",
+   "org": "Utlyze",
+   "maker": "company",
+   "description": "Agents reconcile invoices, bookings and changing instructions across four business functions, scored by exact checks and blind review.",
+   "size": "240 cases (72 public, 12 in the first comparison)",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://workgrade.org/",
+   "code": "https://github.com/WorkgradeAI/workgrade-benchmarks",
+   "data": "https://huggingface.co/datasets/Cryptojim/workgrade"
+  },
+  {
    "name": "CryoAnalysisBench",
    "domain": "science",
    "category": "Biology and life sciences",
